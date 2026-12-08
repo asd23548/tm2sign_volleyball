@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-07T21:38:49Z",
+  "started_at": "2026-12-08T20:11:35Z",
   "min_year": 2025,
   "current_year": 2026,
   "steps": {
     "matches": {
       "ok": true,
-      "started_at": "2026-12-07T21:38:50Z",
-      "finished_at": "2026-12-07T21:39:51Z",
+      "started_at": "2026-12-08T20:11:35Z",
+      "finished_at": "2026-12-08T20:12:37Z",
       "result": {
         "events_loaded": 0,
         "db_counts": {
@@ -40,8 +40,8 @@
     },
     "points": {
       "ok": true,
-      "started_at": "2026-12-07T21:39:52Z",
-      "finished_at": "2026-12-07T21:39:56Z",
+      "started_at": "2026-12-08T20:12:37Z",
+      "finished_at": "2026-12-08T20:12:44Z",
       "result": {
         "sources_attempted": 15,
         "sources_ok": 15,
@@ -55,10 +55,10 @@
     },
     "rosters_new": {
       "ok": true,
-      "started_at": "2026-12-07T21:39:56Z",
-      "finished_at": "2026-12-07T21:41:29Z",
+      "started_at": "2026-12-08T20:12:44Z",
+      "finished_at": "2026-12-08T20:14:10Z",
       "result": {
-        "finished_at": "2026-12-07T21:41:29.554356Z",
+        "finished_at": "2026-12-08T20:14:10.038388Z",
         "teams_attempted": 420,
         "teams_with_roster": 0,
         "players": 15044,
@@ -71,10 +71,10 @@
     },
     "rosters_current": {
       "ok": true,
-      "started_at": "2026-12-07T21:41:29Z",
-      "finished_at": "2026-12-07T21:44:42Z",
+      "started_at": "2026-12-08T20:14:10Z",
+      "finished_at": "2026-12-08T20:17:06Z",
       "result": {
-        "finished_at": "2026-12-07T21:44:42.852951Z",
+        "finished_at": "2026-12-08T20:17:06.716151Z",
         "teams_attempted": 879,
         "teams_with_roster": 794,
         "players": 15044,
@@ -86,6 +86,6 @@
       }
     }
   },
-  "finished_at": "2026-12-07T21:44:42Z",
+  "finished_at": "2026-12-08T20:17:06Z",
   "ok": true
 }
