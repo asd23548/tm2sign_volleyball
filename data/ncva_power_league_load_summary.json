@@ -1,6 +1,6 @@
 {
   "league": "NCVA Power League",
-  "started_at": "2026-12-30T16:11:42.409281Z",
+  "started_at": "2026-12-31T16:12:29.836405Z",
   "events": [],
   "totals": {
     "regions": 0,
@@ -37,6 +37,6 @@
     "matches": 35739,
     "rankings": 3302
   },
-  "finished_at": "2026-12-30T16:12:45.343726Z",
+  "finished_at": "2026-12-31T16:13:32.822328Z",
   "db": "/home/runner/work/tm2sign_volleyball/tm2sign_volleyball/database/volleyball.db"
 }
