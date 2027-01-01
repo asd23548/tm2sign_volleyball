@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-31T16:12:29Z",
-  "min_year": 2025,
-  "current_year": 2026,
+  "started_at": "2027-01-01T16:31:01Z",
+  "min_year": 2026,
+  "current_year": 2027,
   "steps": {
     "matches": {
       "ok": true,
-      "started_at": "2026-12-31T16:12:29Z",
-      "finished_at": "2026-12-31T16:13:32Z",
+      "started_at": "2027-01-01T16:31:01Z",
+      "finished_at": "2027-01-01T16:31:11Z",
       "result": {
         "events_loaded": 0,
         "db_counts": {
@@ -18,13 +18,8 @@
           "matches": 35739,
           "rankings": 3302
         },
-        "error_count": 3,
+        "error_count": 2,
         "errors": [
-          {
-            "event_id": 1823,
-            "name": "2025 NCVA Girls Power League",
-            "error": "table teams has no column named club_team_id"
-          },
           {
             "event_id": 2136,
             "name": "2026 NCVA Girls Power League",
@@ -40,13 +35,13 @@
     },
     "points": {
       "ok": true,
-      "started_at": "2026-12-31T16:13:32Z",
-      "finished_at": "2026-12-31T16:13:40Z",
+      "started_at": "2027-01-01T16:31:11Z",
+      "finished_at": "2027-01-01T16:31:16Z",
       "result": {
-        "sources_attempted": 16,
-        "sources_ok": 15,
-        "sources_empty_or_error": 1,
-        "rows_upserted_this_run": 1317,
+        "sources_attempted": 7,
+        "sources_ok": 7,
+        "sources_empty_or_error": 0,
+        "rows_upserted_this_run": 738,
         "points_rows_total": 2175,
         "team_codes_matched_to_teams": 925,
         "errors": [],
@@ -55,11 +50,11 @@
     },
     "rosters_new": {
       "ok": true,
-      "started_at": "2026-12-31T16:13:40Z",
-      "finished_at": "2026-12-31T16:15:22Z",
+      "started_at": "2027-01-01T16:31:16Z",
+      "finished_at": "2027-01-01T16:31:37Z",
       "result": {
-        "finished_at": "2026-12-31T16:15:22.540555Z",
-        "teams_attempted": 420,
+        "finished_at": "2027-01-01T16:31:37.551579Z",
+        "teams_attempted": 85,
         "teams_with_roster": 0,
         "players": 15044,
         "player_stints": 22207,
@@ -71,12 +66,12 @@
     },
     "rosters_current": {
       "ok": true,
-      "started_at": "2026-12-31T16:15:22Z",
-      "finished_at": "2026-12-31T16:18:41Z",
+      "started_at": "2027-01-01T16:31:37Z",
+      "finished_at": "2027-01-01T16:31:37Z",
       "result": {
-        "finished_at": "2026-12-31T16:18:41.952818Z",
-        "teams_attempted": 879,
-        "teams_with_roster": 794,
+        "finished_at": "2027-01-01T16:31:37.581335Z",
+        "teams_attempted": 0,
+        "teams_with_roster": 0,
         "players": 15044,
         "player_stints": 22207,
         "staff": 2421,
@@ -86,6 +81,6 @@
       }
     }
   },
-  "finished_at": "2026-12-31T16:18:41Z",
+  "finished_at": "2027-01-01T16:31:37Z",
   "ok": true
 }

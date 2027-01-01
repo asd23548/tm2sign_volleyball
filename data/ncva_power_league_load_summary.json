@@ -1,6 +1,6 @@
 {
   "league": "NCVA Power League",
-  "started_at": "2026-12-31T16:12:29.836405Z",
+  "started_at": "2027-01-01T16:31:01.202119Z",
   "events": [],
   "totals": {
     "regions": 0,
@@ -12,11 +12,6 @@
     "rankings": 0
   },
   "errors": [
-    {
-      "event_id": 1823,
-      "name": "2025 NCVA Girls Power League",
-      "error": "table teams has no column named club_team_id"
-    },
     {
       "event_id": 2136,
       "name": "2026 NCVA Girls Power League",
@@ -37,6 +32,6 @@
     "matches": 35739,
     "rankings": 3302
   },
-  "finished_at": "2026-12-31T16:13:32.822328Z",
+  "finished_at": "2027-01-01T16:31:10.953079Z",
   "db": "/home/runner/work/tm2sign_volleyball/tm2sign_volleyball/database/volleyball.db"
 }

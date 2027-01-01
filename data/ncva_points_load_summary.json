@@ -1,8 +1,8 @@
 {
-  "sources_attempted": 16,
-  "sources_ok": 15,
-  "sources_empty_or_error": 1,
-  "rows_upserted_this_run": 1317,
+  "sources_attempted": 7,
+  "sources_ok": 7,
+  "sources_empty_or_error": 0,
+  "rows_upserted_this_run": 738,
   "points_rows_total": 2175,
   "team_codes_matched_to_teams": 925,
   "errors": [],
