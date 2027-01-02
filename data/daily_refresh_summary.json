@@ -1,12 +1,12 @@
 {
-  "started_at": "2027-01-01T16:31:01Z",
+  "started_at": "2027-01-02T15:14:40Z",
   "min_year": 2026,
   "current_year": 2027,
   "steps": {
     "matches": {
       "ok": true,
-      "started_at": "2027-01-01T16:31:01Z",
-      "finished_at": "2027-01-01T16:31:11Z",
+      "started_at": "2027-01-02T15:14:40Z",
+      "finished_at": "2027-01-02T15:14:51Z",
       "result": {
         "events_loaded": 0,
         "db_counts": {
@@ -35,8 +35,8 @@
     },
     "points": {
       "ok": true,
-      "started_at": "2027-01-01T16:31:11Z",
-      "finished_at": "2027-01-01T16:31:16Z",
+      "started_at": "2027-01-02T15:14:51Z",
+      "finished_at": "2027-01-02T15:14:56Z",
       "result": {
         "sources_attempted": 7,
         "sources_ok": 7,
@@ -50,10 +50,10 @@
     },
     "rosters_new": {
       "ok": true,
-      "started_at": "2027-01-01T16:31:16Z",
-      "finished_at": "2027-01-01T16:31:37Z",
+      "started_at": "2027-01-02T15:14:56Z",
+      "finished_at": "2027-01-02T15:15:20Z",
       "result": {
-        "finished_at": "2027-01-01T16:31:37.551579Z",
+        "finished_at": "2027-01-02T15:15:20.560996Z",
         "teams_attempted": 85,
         "teams_with_roster": 0,
         "players": 15044,
@@ -66,10 +66,10 @@
     },
     "rosters_current": {
       "ok": true,
-      "started_at": "2027-01-01T16:31:37Z",
-      "finished_at": "2027-01-01T16:31:37Z",
+      "started_at": "2027-01-02T15:15:20Z",
+      "finished_at": "2027-01-02T15:15:20Z",
       "result": {
-        "finished_at": "2027-01-01T16:31:37.581335Z",
+        "finished_at": "2027-01-02T15:15:20.594600Z",
         "teams_attempted": 0,
         "teams_with_roster": 0,
         "players": 15044,
@@ -81,6 +81,6 @@
       }
     }
   },
-  "finished_at": "2027-01-01T16:31:37Z",
+  "finished_at": "2027-01-02T15:15:20Z",
   "ok": true
 }
